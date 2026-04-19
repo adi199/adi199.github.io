@@ -1,19 +1,33 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+  <h1>Aditya's Personal Portfolio</h1>
+  <p>
+    Welcome to the repository for my personal portfolio website, hosted on <a href="https://adi199.github.io/">GitHub Pages</a>.
+  </p>
 </div>
 
-# Run and deploy your AI Studio app
+## 🌟 Overview
 
-This contains everything you need to run your app locally.
+This repository contains the source code for my developer portfolio. It serves as a central hub for my work as a **Full-Stack Software Engineer**, showcasing my journey in building scalable applications, high-performance backends, and intelligent AI-driven workflows.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1AAJ3VBKDFlYy119hu5ouuL2iB9WW_y5G
+## 🧠 Current Explorations
 
-## Run Locally
+Beyond standard web development, I am heavily focused on the technical architecture of Artificial Intelligence. I am actively researching and building around:
+- **LLM Architecture:** Context optimization, Model Context Protocol (MCP) to reduce context bloating in AI agents.
+- **Data-Driven UX:** Converting complex data (like quarterly financial reports) into highly visual, "snackable" formats.
 
-**Prerequisites:**  Node.js
+## 💻 Local Development
 
+To explore the code or run this portfolio locally, follow these steps:
 
-1. Install dependencies:
-   `npm install`
-3. Run the app:
-   `npm run dev`
+```bash
+# Clone the repository
+git clone [https://github.com/adi199/adi199.github.io.git](https://github.com/adi199/adi199.github.io.git)
+
+# Navigate into the directory
+cd adi199.github.io
+
+# Install dependencies (assuming an npm environment)
+npm install
+
+# Start the local development server
+npm start

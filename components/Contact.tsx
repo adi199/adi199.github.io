@@ -1,8 +1,8 @@
 import React from 'react';
 
 const SOCIALS = [
-  { name: 'GitHub', slug: 'github', url: 'https://github.com/adi199', brandColor: '#ffffff' },
-  { name: 'LinkedIn', slug: 'linkedin', url: 'https://linkedin.com/in/aditya--singh', brandColor: '#0A66C2' }
+  { name: 'GitHub', slug: 'github', icon: '/github-icon.png', url: 'https://github.com/adi199', brandColor: '#ffffff' },
+  { name: 'LinkedIn', slug: 'linkedin', icon: '/linkedin-icon.png', url: 'https://linkedin.com/in/aditya--singh', brandColor: '#0A66C2' }
 ];
 
 const Contact: React.FC = () => (
@@ -36,20 +36,9 @@ const Contact: React.FC = () => (
               title={social.name}
             >
               <img 
-                src={`https://cdn.simpleicons.org/${social.slug}/9CA3AF`} 
+                src={social.icon}
                 className="size-6 transition-all duration-300 group-hover:scale-110 group-hover:brightness-200" 
-                alt={social.name} 
-                style={{ 
-                  filter: 'grayscale(100%) brightness(0.8)',
-                }}
-                onMouseOver={(e) => {
-                  e.currentTarget.style.filter = 'none';
-                  e.currentTarget.src = `https://cdn.simpleicons.org/${social.slug}/${social.brandColor.replace('#', '')}`;
-                }}
-                onMouseOut={(e) => {
-                  e.currentTarget.style.filter = 'grayscale(100%) brightness(0.8)';
-                  e.currentTarget.src = `https://cdn.simpleicons.org/${social.slug}/9CA3AF`;
-                }}
+                alt={social.name}
               />
               <div 
                 className="absolute -inset-2 rounded-xl opacity-0 group-hover:opacity-20 blur-xl transition-opacity pointer-events-none"
@@ -61,8 +50,7 @@ const Contact: React.FC = () => (
       </div>
 
       <div className="pt-16 border-t border-white/5 mt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] font-mono text-gray-600 uppercase tracking-widest">
-        <p>© 2025 Aditya Singh</p>
-        <p>Built with Precision & Passion</p>
+        <p>© 2026 Aditya Singh</p>
       </div>
     </div>
     <div className="absolute inset-0 bg-gradient-to-t from-purple-500/5 via-transparent to-transparent pointer-events-none"></div>

@@ -31,6 +31,15 @@ export const EXPERIENCE: ExperienceItem[] = [
     achievements: [
       "Led a zero-downtime PostgreSQL-to-Cosmos DB migration for terabytes of data using a dual-write strategy, cutting infrastructure costs by 60%. Re-architected the Seller Management domain from REST to event-driven using Azure Service Bus and the Outbox Pattern for guaranteed delivery.",
     ]
+  },
+  {
+    year: "Jun 2019 - Jul 2019",
+    role: "Software Engineer Intern",
+    company: "IIT Roorkee",
+    location: "Roorkee, India",
+    achievements: [
+      "Contributed to Samsung-sponsored speech synthesis project based on Google Tacotron 2 research paper utilizing CNN, LSTM, and Google WaveNet. Minimized prediction model size by 20%, by hyper-parameter tuning and pruning. Refined dataset quality by analyzing and modifying 3 existing Corpuses using python scripts."
+    ]
   }
 ];
 

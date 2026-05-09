@@ -48,21 +48,21 @@ export const PROJECTS: ProjectItem[] = [
     title: "AI Trader View", 
     githubUrl: "https://github.com/adi199/ai-trader-view",
     description: "AI-powered stock analysis dashboard built with Next.js, LangChain, and OpenAI. Features real-time charting with a composable indicator layer and strict Zod-validated data contracts between LLM outputs and UI.",
-    image: "https://picsum.photos/seed/analytics/800/400",
+    image: "ai-trader-view-thumbnail.png",
     tags: ["Python", "RAG", "AI", "Next.js", "LangChain", "OpenAI", "Zod", "Tailwind"],
   },
   {
     title: "AI Resume Intelligence Platform",
     githubUrl: "https://github.com/adi199/ai-trader-view",
     description: "Offline-first Electron + React desktop app that runs LangChain with Groq's streaming API entirely locally — keeping resume data private while delivering real-time structured feedback via schema-driven JSON rendering.",
-    image: "https://picsum.photos/seed/gateway/800/400",
+    image: "resume-reviewer-thumbnail.png",
     tags: ["AI", "LangChain", "PostgreSQL", "AWS"]
   },
   {
     title: "Java-Based Database Management System",
     githubUrl: "https://github.com/adi199/Java-Based-Database-Management-System",
     description: "Designed a high-performance database management system (RDBMS) from the ground up using Java. Incorporated optimized data structures such as B+ Trees to enhance data storage, manipulation, and retrieval processes. Achieved a 15% improvement in query performance and reduced disk reads by 30%, demonstrating significant efficiency gains",
-    image: "https://picsum.photos/seed/gateway/800/400",
+    image: "java-dbms-thumbnail.png",
     tags: ["Java", "Algorithms"]
   },
   {

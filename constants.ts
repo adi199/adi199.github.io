@@ -10,11 +10,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     company: "Gently US Inc",
     location: "Los Angeles, CA",
     achievements: [
-      "Designing, implementing emerging feature & resolving critical bugs for Warehouse & Transportation Management Systems",
-      "Developed phone number masking service using Twilio Voice API to ensure the privacy of personally identifiable information",
-      "Engineered solution to optimize Last Mile delivery routing, achieving 50% increase in operational efficiency",
-      "Conducted comprehensive data collection & analysis, presenting insights through interactive dashboards on Grafana Cloud",
-      "Designed intricate order scheduling logic in the Transportation Management System, streamlining order life cycle"
+      "Built AI-powered pipelines and event-driven microservices from the ground up — including a GPT-4 RAG support agent with 85% autonomous resolution and an SQS-based ingestion system handling 20K+ daily events. Owned architecture decisions across the full stack, from LLM infrastructure to Kubernetes CI/CD on EKS.",
     ],
     isCurrent: true
   },
@@ -24,11 +20,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     company: "Helping Hands",
     location: "AZ, USA",
     achievements: [
-      "Developed professional social media platform using MERN stack, serving 1000+ users, fostering professional networking",
-      "Crafted RESTful APIs utilizing Express.js, handling staggering 106 QPS, optimizing user experience and system efficiency",
-      "Deployed ML for resume skills extraction, boosting job recommendations by 30%, showcasing innovative talent acquisition",
-      "Applied Identity Access Management capability through JWT/OAUTH, resulting in advance security enhancement",
-      "Built Mongodb/Node.js notification system handling 500 daily active users, enabling seamless real-time communication"
+      "Designed a multi-stage LangChain resume parsing pipeline and a Kafka-based fan-out notification system supporting parallel email, push, and in-app delivery. Built and scaled a domain-driven microservices backend to 106 QPS under 120ms latency.",
     ]
   },
   {
@@ -37,12 +29,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     company: "Carrefour",
     location: "Dubai, UAE",
     achievements: [
-      "Cut resource costs by 30% via designing and developing an in-house Spring Boot Seller management micro-service",
-      "Boosted data processing with Azure ServiceBus, optimizing ETL pipelines across 6 microservices for enhanced performance",
-      "Achieved 60% cost reduction through data analysis and Python script development for migration procedures",
-      "Improved software reliability and testing effectiveness by achieving a 90% code coverage, ensuring robust code quality",
-      "Strengthen existing archive system by creating a robust and high throughput micro-service in Spring Boot that routinely processes 10+ GB files and keeps a detailed record for each event.",
-      "Boasted sales by implementing product variants to existing product models in SAP Hybris."
+      "Led a zero-downtime PostgreSQL-to-Cosmos DB migration for terabytes of data using a dual-write strategy, cutting infrastructure costs by 60%. Re-architected the Seller Management domain from REST to event-driven using Azure Service Bus and the Outbox Pattern for guaranteed delivery.",
     ]
   }
 ];

@@ -36,14 +36,16 @@ export const EXPERIENCE: ExperienceItem[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
-    title: "AI Book Recommendation System", 
-    description: "System leverages word embeddings for semantic understanding, Retrieval-Augmented Generation (RAG) to combine knowledge retrieval with generative models, and vector search algorithms like FAISS for efficient similarity matching, enabling precise, context-aware personalized recommendation",
+    title: "AI Trader View", 
+    githubUrl: "https://github.com/adi199/ai-trader-view",
+    description: "AI-powered stock analysis dashboard built with Next.js, LangChain, and OpenAI. Features real-time charting with a composable indicator layer and strict Zod-validated data contracts between LLM outputs and UI.",
     image: "https://picsum.photos/seed/analytics/800/400",
-    tags: ["Python", "RAG", "AI"]
+    tags: ["Python", "RAG", "AI", "Next.js", "LangChain", "OpenAI", "Zod", "Tailwind"],
   },
   {
-    title: "AI-Powered Notebook Assistant",
-    description: "Architected an AI-powered notebook assistant leveraging Langchain, Google Gemini, and PostgreSQL for efficient data processing and context extraction. Integrated with cloud-based systems like AWS Lambda and S3 for real-time document analysis, enabling seamless knowledge management and automation",
+    title: "AI Resume Intelligence Platform",
+    githubUrl: "https://github.com/adi199/ai-trader-view",
+    description: "Offline-first Electron + React desktop app that runs LangChain with Groq's streaming API entirely locally — keeping resume data private while delivering real-time structured feedback via schema-driven JSON rendering.",
     image: "https://picsum.photos/seed/gateway/800/400",
     tags: ["AI", "LangChain", "PostgreSQL", "AWS"]
   },
@@ -60,13 +62,6 @@ export const PROJECTS: ProjectItem[] = [
     description: "Programmed a Python application to identify and track body joints with minimum 50% confidence by utilizing MediaPipe.Effectively identified and categorized inaccurate poses with an 96% precision, using KNN model",
     image: "https://picsum.photos/seed/gateway/800/400",
     tags: ["Python", "Computer Vision", "KNN"]
-  },
-  {
-    title: "Chat Forever",
-    githubUrl: "https://github.com/adi199/ChatForever",
-    description: "Developed a real-time chat application using React, Node.js, and Socket.io. Implemented features like user authentication, group chats, and message persistence with MongoDB. Ensured secure communication through JWT tokens and encrypted data transmission.",
-    image: "https://picsum.photos/seed/gateway/800/400",
-    tags: ["React", "Node.js", "Socket.io", "MongoDB"]
   }
 ];
 

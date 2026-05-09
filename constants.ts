@@ -72,21 +72,39 @@ export const PROJECTS: ProjectItem[] = [
 
 export const SKILLS: SkillCategory[] = [
   {
-    title: "Frontend",
+    title: "Languages",
     icon: "devices",
-    skills: ["React", "TypeScript", "Tailwind", "Next.js", "Redux"],
+    skills: ["Java", "Python", "TypeScript", "JavaScript", "Go"],
     colorClass: "from-purple-500/20 to-blue-500/10 text-purple-400"
   },
   {
     title: "Backend",
     icon: "dns",
-    skills: ["Java", "Node.js", "Spring Boot", "Python", "Go", "Postgres", "Redis", "GraphQL"],
+    skills: ["Node.js", "Spring Boot", "Express", "NestJS", "GraphQL", "GRPC"],
     colorClass: "from-blue-500/20 to-purple-500/10 text-blue-400"
   },
   {
-    title: "DevOps",
-    icon: "settings_suggest",
-    skills: ["Docker", "Github Actions", "AWS", "CI/CD", "Terraform"],
+    title: "Infrastructure",
+    icon: "water_pump",
+    skills: ["Docker", "Github Actions", "Redis", "Kafka", "Kubernetes", "RabbitMQ"],
+    colorClass: "from-pink-500/20 to-orange-500/10 text-green-400"
+  },
+  {
+    title: "Databases",
+    icon: "database",
+    skills: ["PostgreSQL", "MySQL", "MongoDB", "DynamoDB", "Cassandra", "ElasticSearch"],
     colorClass: "from-pink-500/20 to-orange-500/10 text-pink-400"
+  },
+  {
+    title: "AI/ML",
+    icon: "smart_toy",
+    skills: ["RAG", "FAISS", "LangChain", "Gemini", "OpenCV", "Scikit-Learn", "PyTorch", "TensorFlow"],
+    colorClass: "from-pink-500/20 to-orange-500/10 text-white-400"
+  },
+  {
+    title: "Cloud",
+    icon: "cloud",
+    skills: ["AWS ( Lambda, SQS, S3, EKS", "Azure ( Service Bus )", "GCP ( Vertex AI, Cloud Run )"],
+    colorClass: "from-pink-500/20 to-orange-500/10 text-orange-400"
   }
 ];

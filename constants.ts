@@ -11,7 +11,7 @@ export const EXPERIENCE: TimelineItem[] = [
     title: 'Gently',
     role: 'Lead Software Engineer',
     summary:
-      'I built the GPT-4 support agent that resolves 85% of questions without a person, and the SQS pipeline behind it that takes in over 20,000 events a day. I own the architecture from the LLM layer to Kubernetes.',
+      'Gently handles last-mile delivery for online brands. I work across its internal tools, backend services and merchant integrations, and build AI agents for the operations team.',
     place: 'sf',
     placeAlt: 'Pixel art of the Golden Gate Bridge and the San Francisco skyline at sunset',
   },
@@ -20,7 +20,7 @@ export const EXPERIENCE: TimelineItem[] = [
     title: 'Helping Hands',
     role: 'Software Developer',
     summary:
-      'I designed a microservices backend that handled 106 requests a second in under 120 ms, a LangChain pipeline that reads resumes, and Kafka notifications across email, push and in-app.',
+      'A platform that matched job seekers with work. I worked on its backend, from user profiles and matching to notifications and resume parsing.',
     place: 'az',
     placeAlt: 'Pixel art of saguaro cacti and red buttes in Arizona',
   },
@@ -29,7 +29,7 @@ export const EXPERIENCE: TimelineItem[] = [
     title: 'Carrefour',
     role: 'Software Developer',
     summary:
-      'I led the move of terabytes of data from PostgreSQL to Cosmos DB with no downtime, which cut infrastructure costs by 60%. I also rebuilt the Seller Management domain around events.',
+      'I worked on the backend services behind Carrefour’s online store. That ranged from product data and order emails to processing daily sales, and included moving older services to newer systems.',
     place: 'dubai',
     placeAlt: 'Pixel art of the Dubai skyline across the water',
   },
@@ -38,7 +38,7 @@ export const EXPERIENCE: TimelineItem[] = [
     title: 'IIT Roorkee',
     role: 'Software Engineer Intern',
     summary:
-      'I worked on a Samsung-sponsored speech synthesis project based on Google’s Tacotron 2, and made the model 20% smaller.',
+      'A research internship in speech synthesis, sponsored by Samsung, where I worked on training data and model size.',
     place: 'roorkee',
     placeAlt: 'Pixel art of a canal bridge below the Himalayas',
   },

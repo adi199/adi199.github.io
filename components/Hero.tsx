@@ -10,7 +10,7 @@ const Hero: React.FC = () => (
     />
     <div className="who">
       <h1>Aditya Singh</h1>
-      <p>Senior Backend Engineer</p>
+      <p>Lead Software Engineer</p>
       <nav>
         <a href="#work">Experience</a>
         <a href="#projects">Projects</a>

@@ -12,8 +12,8 @@ const App: React.FC = () => (
     <Hero />
     <main>
       <p className="intro">
-        I’m a backend engineer in San Francisco. I build event-driven services, move large databases without taking them
-        offline, and lately work on the LLM systems that sit on top of them.
+        Hi, I’m Aditya, a software engineer. I like taking a product from first idea to something people use, and lately
+        I’ve been building AI agents.
       </p>
       <h2 id="work">Experience</h2>
       <Timeline items={EXPERIENCE} />

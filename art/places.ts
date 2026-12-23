@@ -136,7 +136,7 @@ const PLACES = {
     }
   },
   dubai(k: Brush) {
-    const { R, sky, disc, tower, line, poly } = k,
+    const { R, sky, disc, tower, poly } = k,
       b = 35;
     sky(['#2c4a78', '#6b7f9f', '#bb9a9c', '#efbd92', '#fbdca8'], b);
     disc(62, 24, 6, '#ffeebf');
@@ -189,7 +189,7 @@ const PLACES = {
     poly('#d9c3ad', [22.6, 32], [22.6, 39], [18, 39]);
   },
   roorkee(k: Brush) {
-    const { R, poly, sky, line } = k;
+    const { R, poly, sky } = k;
     sky(['#3f5f86', '#7690ac', '#b7b9bd', '#f0cfae'], 27);
     const mt = (x, t, w) => {
       poly('#8496b4', [x - w, 29], [x, t], [x + w, 29]);
@@ -227,7 +227,7 @@ const PLACES = {
     R(25, 23, 4, 1, '#3b4a56');
   },
   dallas(k: Brush) {
-    const { R, sky, tower, disc, line } = k,
+    const { R, sky, tower, disc } = k,
       b = 38;
     sky(['#131f3c', '#1e3259', '#3b4f7c', '#5d6592', '#8d7f9f'], b);
     const q = rng(2);

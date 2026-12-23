@@ -7,7 +7,7 @@
 
 ## 🌟 Overview
 
-This repository contains the source code for my developer portfolio. It serves as a central hub for my work as a **Full-Stack Software Engineer**, showcasing my journey in building scalable applications, high-performance backends, and intelligent AI-driven workflows.
+This repository contains the source code for my developer portfolio. It serves as a central hub for my work as a **Software Engineer**, showcasing my journey in building scalable applications, high-performance backends, and intelligent AI-driven workflows.
 
 ## 🧠 Current Explorations
 
@@ -21,7 +21,7 @@ To explore the code or run this portfolio locally, follow these steps:
 
 ```bash
 # Clone the repository
-git clone [https://github.com/adi199/adi199.github.io.git](https://github.com/adi199/adi199.github.io.git)
+git clone https://github.com/adi199/adi199.github.io.git
 
 # Navigate into the directory
 cd adi199.github.io
@@ -30,4 +30,4 @@ cd adi199.github.io
 npm install
 
 # Start the local development server
-npm start
+npm run dev

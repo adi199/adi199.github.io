@@ -1,31 +1,26 @@
+import type { PictureName } from './art/pictures';
+import type { PlaceName } from './art/places';
 
-export interface ExperienceItem {
-  year: string;
+export interface TimelineItem {
+  when: string;
+  title: string;
   role: string;
-  company: string;
-  location: string;
-  achievements: string[];
-  isCurrent?: boolean;
+  summary?: string;
+  place: PlaceName;
+  /** Describes the picture of the place for screen readers. */
+  placeAlt: string;
 }
 
 export interface ProjectItem {
   title: string;
+  url: string;
   description: string;
-  image: string;
-  tags: string[];
-  githubUrl?: string;
-  liveUrl?: string;
+  tech: string;
+  picture: PictureName;
+  pictureAlt: string;
 }
 
-export interface SkillCategory {
+export interface SkillGroup {
   title: string;
-  icon: string;
-  skills: string[];
-  colorClass: string;
-}
-
-// Fix: Added missing Message interface for chatbot components
-export interface Message {
-  role: 'user' | 'model';
-  text: string;
+  skills: string;
 }

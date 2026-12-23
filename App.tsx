@@ -1,36 +1,35 @@
 import React from 'react';
-import Header from './components/Header';
-import { HeroMain, HeroImage } from './components/Hero';
-import About from './components/About';
-import CoreFocus from './components/CoreFocus';
-import TechStack from './components/TechStack';
-import Experience from './components/Experience';
+import Hero from './components/Hero';
+import Timeline from './components/Timeline';
 import Projects from './components/Projects';
-import Education from './components/Education';
-import Certifications from './components/Certifications';
+import Skills from './components/Skills';
 import Contact from './components/Contact';
+import Lake from './components/Lake';
+import { EDUCATION, EXPERIENCE } from './constants';
 
-const App: React.FC = () => {
-  return (
-    <div className="relative min-h-screen">
-      <Header />
-      
-      <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-24 pb-20">
-        <div className="grid grid-cols-12 gap-6">
-          <HeroMain />
-          <HeroImage />
-          <About />
-          <CoreFocus />
-          <TechStack />
-          <Experience />
-          <Projects />
-          <Education />
-          <Certifications />
-          <Contact />
-        </div>
-      </main>
+const App: React.FC = () => (
+  <>
+    <Hero />
+    <main>
+      <p className="intro">
+        I’m a backend engineer in Los Angeles. I build event-driven services, move large databases without taking them
+        offline, and lately work on the LLM systems that sit on top of them.
+      </p>
+      <h2 id="work">Experience</h2>
+      <Timeline items={EXPERIENCE} />
+      <Projects />
+      <Skills />
+      <h2 id="education">Education</h2>
+      <Timeline items={EDUCATION} />
+      <p className="certs">
+        I’m also certified as an AWS Solutions Architect, and hold Google’s Cybersecurity Professional Certificate.
+      </p>
+      <Contact />
+    </main>
+    <div className="night">
+      <Lake scene="night" />
     </div>
-  );
-};
+  </>
+);
 
 export default App;

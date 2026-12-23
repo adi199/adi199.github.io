@@ -53,11 +53,11 @@ export const EDUCATION: TimelineItem[] = [
     placeAlt: 'Pixel art of the Dallas skyline at night',
   },
   {
-    when: '2017 to 2021, Punjab, India',
+    when: '2017 to 2021, Himachal Pradesh, India',
     title: 'Chitkara University',
     role: 'B.S. Computer Science',
-    place: 'punjab',
-    placeAlt: 'Pixel art of wheat fields in Punjab with a tractor',
+    place: 'himachal',
+    placeAlt: 'Pixel art of terraced hills and cedar trees below snowy peaks in Himachal Pradesh',
   },
 ];
 

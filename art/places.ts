@@ -244,55 +244,68 @@ const PLACES = {
       R(x, b + 2 + q() * 8, (1 + q() * 3) | 0, 1, q() > 0.6 ? '#b98d62' : '#2c4570');
     }
   },
-  punjab(k: Brush) {
+  himachal(k: Brush) {
     const { R, poly, sky, disc } = k;
-    sky(['#5279a0', '#8fa9ba', '#dcc8a8', '#f8dba6'], 25);
-    disc(60, 14, 5, '#fff2c6');
+    sky(['#4a6f9c', '#86a5bd', '#cfc9bd', '#f6d9ae'], 26);
     for (const [x, y, w] of [
-      [8, 7, 13],
-      [11, 5, 7],
-      [36, 10, 10],
-      [38, 8, 5],
+      [50, 5, 12],
+      [54, 3, 6],
+      [4, 9, 9],
     ])
       R(x, y, w, 2, '#e9ddd0');
-    R(0, 22, 80, 4, '#64836c');
-    const tree = (x, s) => {
-      R(x, 24 - s * 0.2, 2, (s * 0.5) | 0, '#5b4038');
-      disc(x + 1, (24 - s * 0.6) | 0, (s * 0.5) | 0, '#3f6654');
-      disc(x, (23 - s * 0.75) | 0, (s * 0.3) | 0, '#57826a');
+    // snow peaks
+    const peak = (x: number, top: number, w: number) => {
+      const s = (30 - top) * 0.45;
+      poly('#8d9dba', [x - w, 30], [x, top], [x + w, 30]);
+      poly('#7084a8', [x, top], [x + w, 30], [x + w * 0.15, 30]);
+      poly('#f8ebe0', [x, top], [x - w * 0.45, top + s], [x - w * 0.2, top + s * 0.8], [x, top + s * 1.1]);
+      poly('#bccadd', [x, top], [x, top + s * 1.1], [x + w * 0.22, top + s * 0.8], [x + w * 0.45, top + s]);
     };
-    tree(5, 11);
-    tree(14, 8);
-    tree(73, 12);
-    R(26, 16, 22, 9, '#c98a70');
-    R(26, 16, 22, 1, '#ecc09c');
-    R(33, 13, 8, 12, '#d59a7e');
-    R(33, 13, 8, 1, '#f2cda9');
-    for (let x = 28; x < 47; x += 3)
-      if (x < 32 || x > 41) {
-        R(x, 18, 1, 2, '#5b3b40');
-        R(x, 21, 1, 2, '#5b3b40');
+    peak(64, 12, 17);
+    peak(14, 14, 16);
+    peak(38, 7, 21);
+    // wooded ridge, then terraced fields stepping down the slope
+    poly('#5b7f82', [0, 25], [16, 21], [34, 26], [54, 20], [80, 26], [80, 48], [0, 48]);
+    const steps = ['#4f8061', '#64966a', '#7fae70', '#649a68', '#8dba74', '#5a8f63'];
+    const edge = (x: number, i: number) => 27 + i * 3.6 + Math.sin(x * 0.075 + i * 0.5) * 2.2 - x * 0.03;
+    steps.forEach((fill, i) => {
+      for (let x = 0; x < 80; x++) {
+        const y = Math.round(edge(x, i));
+        R(x, y, 1, 48 - y, fill);
+        R(x, y, 1, 1, '#b5d18a');
+        R(x, y - 1, 1, 1, '#3f6652');
       }
-    R(36, 20, 2, 5, '#5b3b40');
-    R(35, 16, 1, 2, '#5b3b40');
-    R(38, 16, 1, 2, '#5b3b40');
-    R(0, 25, 80, 23, '#cd9f4b');
-    const q = rng(6);
-    for (let y = 25; y < 48; y += 1) {
-      const d = (y - 25) / 23;
-      for (let x = q() * 3; x < 80; x += 1.6 + q() * (1.5 + d * 2))
-        R(x, y, 1, (1 + d * 3) | 0, ['#ecca6e', '#b5842f', '#dcb355', '#f4db8a'][(q() * 4) | 0]);
-    }
-    R(50, 29, 10, 5, '#c4504a');
-    R(58, 26, 1, 4, '#4a2c33');
-    R(47, 25, 6, 1, '#7f3338');
-    R(47, 26, 1, 5, '#7f3338');
-    R(52, 26, 1, 4, '#7f3338');
-    R(49, 27, 2, 3, '#33404f');
-    disc(49, 34, 3, '#2b2433');
-    disc(49, 34, 1, '#e7c069');
-    disc(58, 35, 2, '#2b2433');
-    R(58, 35, 1, 1, '#e7c069');
+    });
+    // slate-roofed house with a wooden balcony
+    R(43, 28, 15, 9, '#eadfce');
+    R(43, 28, 1, 9, '#fff3dd');
+    R(43, 32, 15, 1, '#8a5a48');
+    for (let x = 44; x < 58; x += 3) R(x, 30, 1, 2, '#a9705a');
+    R(46, 33, 2, 4, '#5b3b40');
+    R(52, 33, 3, 2, '#ffd98a');
+    poly('#4d566f', [40, 28], [45, 22], [56, 22], [61, 28]);
+    R(45, 22, 11, 1, '#7c87a0');
+    for (let x = 42; x < 60; x += 4) R(x, 26, 2, 1, '#69738c');
+    // deodar cedars, with wide flat branches
+    const cedar = (x: number, base: number, h: number) => {
+      R(x, base - 3, 1, 4, '#4a3438');
+      for (let i = 0; i < h; i++) {
+        const w = Math.round((i / h) * h * 0.3 * (i % 4 === 3 ? 1.25 : i % 4 === 0 ? 0.55 : 0.85));
+        R(x - w, base - 3 - h + i, w * 2 + 1, 1, '#22483f');
+        if (w > 1 && i % 4 === 3) R(x - w, base - 3 - h + i, w, 1, '#4d7f66');
+      }
+    };
+    cedar(65, 36, 17);
+    cedar(73, 41, 25);
+    cedar(8, 42, 27);
+    cedar(17, 39, 17);
+    cedar(27, 44, 12);
+    for (const [x, y] of [
+      [36, 41],
+      [49, 43],
+      [58, 40],
+    ])
+      disc(x, y, 1, '#3f6e52');
   },
 };
 

@@ -12,7 +12,7 @@ const App: React.FC = () => (
     <Hero />
     <main>
       <p className="intro">
-        I’m a backend engineer in Los Angeles. I build event-driven services, move large databases without taking them
+        I’m a backend engineer in San Francisco. I build event-driven services, move large databases without taking them
         offline, and lately work on the LLM systems that sit on top of them.
       </p>
       <h2 id="work">Experience</h2>

@@ -7,13 +7,13 @@ export const EMAIL = 'adi.singh199@gmail.com';
 
 export const EXPERIENCE: TimelineItem[] = [
   {
-    when: 'May 2024 to now, Los Angeles',
+    when: 'May 2024 to now, San Francisco',
     title: 'Gently',
-    role: 'Senior Software Engineer',
+    role: 'Lead Software Engineer',
     summary:
       'I built the GPT-4 support agent that resolves 85% of questions without a person, and the SQS pipeline behind it that takes in over 20,000 events a day. I own the architecture from the LLM layer to Kubernetes.',
-    place: 'la',
-    placeAlt: 'Pixel art of palm trees and the Los Angeles skyline at sunset',
+    place: 'sf',
+    placeAlt: 'Pixel art of the Golden Gate Bridge and the San Francisco skyline at sunset',
   },
   {
     when: 'Aug 2023 to May 2024, Arizona',

@@ -3,54 +3,72 @@
 import { bayer, brush, rng, type Brush } from './pixels';
 
 const PLACES = {
-  la(k: Brush) {
-    const { R, poly, sky, disc, line, tower } = k,
-      b = 37;
-    sky(['#33497a', '#6c6794', '#b67d91', '#ea9c82', '#f9cf95'], b);
-    disc(48, 27, 8, '#ffe6ad');
-    for (const y of [25, 29, 32]) R(38, y, 21, 1, '#f4b988');
-    poly('#8a6b8b', [0, 33], [12, 28], [24, 32], [38, 29], [56, 33], [70, 27], [80, 31], [80, 38], [0, 38]);
-    [
-      [22, 5, 11],
-      [27, 5, 17],
-      [32, 4, 13],
-      [36, 6, 21],
-      [42, 4, 15],
-      [46, 5, 10],
-    ].forEach(([x, w, h], i) => tower(x, b + 1, w, h, '#4a4673', '#77699a', '#ffd98a', i + 3));
-    R(38, 15, 2, 2, '#4a4673');
-    poly('#34325a', [0, 35], [20, 37], [44, 36], [80, 34], [80, 48], [0, 48]);
-    const q = rng(5);
-    for (let i = 0; i < 34; i++) R(q() * 80, 38 + q() * 6, 1, 1, q() > 0.4 ? '#ffd98a' : '#f3a57c');
-    R(0, 44, 80, 4, '#1b1e3a');
-    const palm = (x, h, lean, s) => {
-      const T = 46 - h;
-      for (let i = 0; i < h; i++) {
-        const u = i / h;
-        R(x + lean * u * u, 46 - i, i < 4 ? 2 : 1.99, 1, i % 3 ? '#1d1a33' : '#2f2947');
-      }
-      const px = x + lean + 1;
-      for (const [a, l] of [
-        [-2.95, 8],
-        [-2.5, 8],
-        [-2, 6],
-        [-1.5, 5],
-        [-1, 6],
-        [-0.6, 8],
-        [-0.15, 8],
-      ])
-        for (let i = 0; i < l * s; i++) {
-          const u = i / (l * s),
-            X = px + Math.cos(a) * i,
-            Y = T + Math.sin(a) * i * 0.8 + u * u * 7 * s;
-          R(X, Y, 1, 2, '#1d1a33');
-          if (i % 2 && u > 0.3) R(X, Y + 2, 1, 1, '#1d1a33');
-        }
+  sf(k: Brush) {
+    const { R, poly, sky, disc, tower } = k;
+    const water = 36;
+    sky(['#3f5688', '#7f7ba3', '#c68f98', '#f0ab88', '#fbd7a2'], water);
+    disc(33, 25, 5, '#ffe9b5');
+    // headlands across the bay
+    poly('#8b7391', [0, 25], [9, 20], [20, 27], [34, 31], [48, 33], [48, 37], [0, 37]);
+    poly('#5f5a80', [0, 31], [8, 27], [17, 32], [26, 36], [0, 37]);
+    // the city, with its pyramid and rounded tower
+    const buildings = [
+      [54, 4, 8],
+      [58, 3, 11],
+      [68, 4, 9],
+      [76, 4, 7],
+    ];
+    buildings.forEach(([x, w, h], i) => tower(x, water, w, h, '#575581', '#8480a6', '#ffdf9c', i + 60));
+    poly('#6a6791', [61, water], [64, 15], [67, water]);
+    poly('#8f8bb0', [61, water], [64, 15], [64, water]);
+    R(72, 20, 4, 16, '#4c4b78');
+    R(73, 19, 2, 1, '#4c4b78');
+    R(72, 20, 1, 16, '#8480a6');
+    for (let y = 22; y < 35; y += 2) R(74, y, 1, 1, '#ffdf9c');
+    // bay
+    R(0, water, 80, 48 - water, '#41608b');
+    R(0, water, 80, 1, '#f2c39c');
+    const q = rng(14);
+    for (let n = 0; n < 42; n++)
+      R(q() * 78, water + 2 + q() * 9, 2 + q() * 5, 1, q() > 0.5 ? '#5c7ea6' : q() > 0.5 ? '#e5ab8d' : '#34527c');
+    // the Golden Gate Bridge
+    const red = '#c9543f',
+      light = '#ee8a62',
+      dark = '#8d3a38';
+    const deck = 32,
+      towers = [16, 46];
+    const cable = (x: number) => {
+      const [a, b] = towers;
+      if (x < a) return 9 + (a - x) * 1.3;
+      if (x > b) return 9 + (x - b) * 1.3;
+      const u = ((x - a) / (b - a)) * 2 - 1;
+      return 29 - u * u * 20;
     };
-    palm(9, 32, 2, 1);
-    palm(18, 23, -2, 0.8);
-    palm(64, 36, 3, 1.05);
-    palm(73, 25, -1, 0.85);
+    for (let x = 0; x < 66; x++) {
+      const y = cable(x);
+      if (y >= deck) continue;
+      if (x % 4 === 1) R(x, y, 1, deck - Math.round(y), '#b8756c');
+      R(x, y, 1, 2, red);
+    }
+    R(0, deck, 66, 2, red);
+    R(0, deck, 66, 1, light);
+    R(0, deck + 2, 66, 1, dark);
+    for (const x of towers) {
+      R(x - 2, 8, 2, 33, red);
+      R(x + 1, 8, 2, 33, red);
+      R(x - 2, 8, 1, 33, light);
+      for (const y of [8, 14, 20, 26]) R(x - 1, y, 3, 2, red);
+      R(x - 3, 40, 7, 2, '#5d4a5c');
+    }
+    // fog drifting in under the deck
+    for (const [x, y, w] of [
+      [0, 35, 13],
+      [3, 37, 17],
+      [24, 35, 16],
+      [28, 37, 12],
+      [51, 36, 14],
+    ])
+      R(x, y, w, 1, '#e9d3cb');
   },
   az(k: Brush) {
     const { R, poly, sky, disc } = k;

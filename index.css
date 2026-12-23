@@ -101,7 +101,6 @@ dl { display: grid; gap: 16px; max-width: 860px; margin: 0 auto; }
 dl div { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 2px 40px; }
 dt { color: var(--soft); }
 dd { margin: 0; }
-.certs { max-width: 40em; margin: 24px auto 0; color: var(--body); text-align: center; }
 .contact { text-align: center; }
 
 @media (max-width: 1000px) {
@@ -115,7 +114,7 @@ dd { margin: 0; }
   h2 { margin-top: 72px; text-align: left; }
   .who { padding-top: 36px; }
   nav { gap: 0 22px; }
-  .certs, .contact { margin-inline: 0; text-align: left; }
+  .contact { margin-inline: 0; text-align: left; }
   dl div { grid-template-columns: minmax(0, 1fr); }
 
   .trail > canvas { left: -8px; margin: 0; }

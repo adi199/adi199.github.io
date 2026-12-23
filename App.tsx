@@ -21,9 +21,6 @@ const App: React.FC = () => (
       <Skills />
       <h2 id="education">Education</h2>
       <Timeline items={EDUCATION} />
-      <p className="certs">
-        I’m also certified as an AWS Solutions Architect, and hold Google’s Cybersecurity Professional Certificate.
-      </p>
       <Contact />
     </main>
     <div className="night">

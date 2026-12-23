@@ -149,7 +149,7 @@ export const PICTURES = {
     }
   },
   trader(k: Brush, t: number) {
-    const { R, line, sky } = k;
+    const { R, line } = k;
     R(0, 0, 104, 46, '#3a2835');
     for (let x = 0; x < 104; x += 13) R(x, 0, 1, 46, '#2e1f2c');
     R(74, 4, 24, 24, '#22162a');
